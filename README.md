@@ -15,8 +15,9 @@ A curated vault of tools, technical tricks, and learning resources. Organised in
 | **Tools** | Software, utilities, and apps for work, development, and everyday tasks. | [Browse tools →](https://ophion-tool-vault.grimmoir.workers.dev/tools) |
 | **Tricks** | Practical commands, shortcuts, and workflows. | [Browse tricks →](https://ophion-tool-vault.grimmoir.workers.dev/tricks) |
 | **Resources** | Documentation, guides, tutorials, and repositories worth keeping. | [Browse resources →](https://ophion-tool-vault.grimmoir.workers.dev/resources) |
+| **Github Trends** | Top 30 Starred Github repo's is listed. | [See Trends →](https://ophion-tool-vault.grimmoir.workers.dev/github-trends) |
 
-*Created with the help of Claude, Astra, and Antigravity.*
+*Created with the help of Claude and Antigravity.*
 
 ## Find. Save. Share.
 
